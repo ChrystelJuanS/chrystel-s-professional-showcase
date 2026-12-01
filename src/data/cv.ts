@@ -285,6 +285,7 @@ export const featuredSideProject = {
   name: "Livaly",
   year: "2026",
   label: "Projet perso",
+  url: "https://livaly.fr",
   tagline: "Qui garde, combien ça coûte, combien on récupère.",
   pitch:
     "Pendant les vacances scolaires, les parents jonglent entre grands-parents, nounou et centre aéré, puis entre les factures, les relevés Pajemploi et un tableur pour s'y retrouver. Livaly réunit les deux : un planning partagé où chaque gardien voit ses créneaux sans créer de compte, et un suivi des dépenses de garde rattaché à chaque créneau. En fin d'année, l'attestation pour le crédit d'impôt de 50 % est prête, sans ressaisie.",

@@ -249,6 +249,14 @@ function Index() {
             <p className="text-base md:text-lg text-foreground/75 leading-relaxed mt-5 max-w-3xl">
               {featuredSideProject.pitch}
             </p>
+            <a
+              href={featuredSideProject.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 mt-6 rounded-full bg-foreground text-background px-5 py-2.5 text-sm font-medium hover:opacity-90 transition"
+            >
+              Découvrir Livaly <span aria-hidden>↗</span>
+            </a>
             <div className="grid md:grid-cols-3 gap-4 md:gap-5 mt-8">
               {featuredSideProject.highlights.map((h) => (
                 <div key={h.title} className="rounded-2xl border border-border bg-white/70 p-5">
