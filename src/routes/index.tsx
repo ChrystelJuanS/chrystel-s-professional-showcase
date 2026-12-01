@@ -8,6 +8,7 @@ import {
   skillsDescription,
   aiUsages,
   personalProjects,
+  featuredSideProject,
   certifications,
   languages,
   hobbies,
@@ -226,6 +227,47 @@ function Index() {
           {experiences.map((exp, i) => (
             <ExperienceCard key={exp.id} exp={exp} index={i} />
           ))}
+        </div>
+      </section>
+
+      {/* PROJET PERSO — LIVALY */}
+      <section id="livaly" className="relative z-10 max-w-6xl mx-auto px-6 md:px-10 py-6 md:py-10">
+        <div className="relative rounded-3xl p-[1.5px] bg-gradient-to-br from-[var(--lilac)] via-[var(--sky)] to-[var(--gold)]">
+          <div className="rounded-[calc(1.5rem-1.5px)] bg-white/85 backdrop-blur p-6 md:p-10">
+            <div className="flex flex-wrap items-center gap-3 mb-4">
+              <span className="text-xs uppercase tracking-[0.22em] font-semibold px-3 py-1 rounded-full border border-border bg-secondary/60 text-foreground/80">
+                {featuredSideProject.label} · {featuredSideProject.year}
+              </span>
+            </div>
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight">
+              {featuredSideProject.name}
+              <span className="text-gradient">.</span>
+            </h2>
+            <p className="font-display italic text-lg md:text-2xl text-gradient mt-2">
+              « {featuredSideProject.tagline} »
+            </p>
+            <p className="text-base md:text-lg text-foreground/75 leading-relaxed mt-5 max-w-3xl">
+              {featuredSideProject.pitch}
+            </p>
+            <div className="grid md:grid-cols-3 gap-4 md:gap-5 mt-8">
+              {featuredSideProject.highlights.map((h) => (
+                <div key={h.title} className="rounded-2xl border border-border bg-white/70 p-5">
+                  <p className="font-display text-lg font-semibold">
+                    <span className="text-accent mr-1.5">✦</span>
+                    {h.title}
+                  </p>
+                  <p className="text-sm text-foreground/70 mt-2 leading-relaxed">{h.text}</p>
+                </div>
+              ))}
+            </div>
+            <div className="flex flex-wrap gap-2 mt-6">
+              {featuredSideProject.tags.map((tag) => (
+                <span key={tag} className="text-xs px-3 py-1 rounded-full border border-border bg-secondary/50 text-foreground/75">
+                  {tag}
+                </span>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

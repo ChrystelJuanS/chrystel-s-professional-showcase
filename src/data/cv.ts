@@ -281,6 +281,30 @@ export const aiUsages = [
   },
 ];
 
+export const featuredSideProject = {
+  name: "Livaly",
+  year: "2026",
+  label: "Projet perso",
+  tagline: "Qui garde, combien ça coûte, combien on récupère.",
+  pitch:
+    "Pendant les vacances scolaires, les parents jonglent entre grands-parents, nounou et centre aéré, puis entre les factures, les relevés Pajemploi et un tableur pour s'y retrouver. Livaly réunit les deux : un planning partagé où chaque gardien voit ses créneaux sans créer de compte, et un suivi des dépenses de garde rattaché à chaque créneau. En fin d'année, l'attestation pour le crédit d'impôt de 50 % est prête, sans ressaisie.",
+  highlights: [
+    {
+      title: "Le besoin",
+      text: "Savoir à tout moment qui garde, combien chaque garde a coûté et ce qui ouvre droit au crédit d'impôt, sans recouper planning et factures à la main.",
+    },
+    {
+      title: "Le produit",
+      text: "Planning et dépenses liés : chaque créneau porte son coût, totaux par gardien et par enfant, export prêt pour la déclaration d'impôts.",
+    },
+    {
+      title: "Construit en solo",
+      text: "De la discovery au développement, assisté par l'IA. Modèle freemium : le planning est gratuit, le suivi des dépenses et l'attestation fiscale sont dans l'offre payante.",
+    },
+  ],
+  tags: ["Produit 0 → 1", "Discovery", "Besoin utilisateur", "Suivi des dépenses", "Crédit d'impôt", "Business model", "Next.js · Firebase", "Claude Code"],
+};
+
 export const personalProjects = [
   {
     title: "Organisation de deux mariages",
